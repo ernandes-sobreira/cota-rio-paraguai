@@ -2861,12 +2861,12 @@
       "03/12/2026",
       "Cáceres",
       "1,83 M;",
-      "+0,07;",
+      "+0,07 M;",
       "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);"
     ],
-    "collected_at": "2026-12-03T11:56:17Z",
+    "collected_at": "2026-12-03T18:05:44Z",
     "collection_method": "verified_public_web",
-    "snapshot_sha256": "455b67c45d39ada6cdd27564f59155a72b018e9dccd887bbaf107f7cd7abc62d"
+    "snapshot_sha256": "feb078441ccceaa1d69fdba55eafff574a0eb9e2931d4095693fc88051ee102d"
   },
   {
     "station": "Ladário",
