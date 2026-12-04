@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source_url": "https://www.marinha.mil.br/chn-6/",
-  "checked_at": "2026-12-04T11:56:25Z",
-  "last_success_at": "2026-12-04T11:56:25Z",
+  "checked_at": "2026-12-04T17:56:57Z",
+  "last_success_at": "2026-12-04T17:56:57Z",
   "fetch_status": "verified_web",
   "stations": [
     {
@@ -26,41 +26,41 @@
     },
     {
       "station": "Ladário",
-      "date": "2026-12-03",
-      "level_m": 1.09,
-      "variation_m": 0.06,
+      "date": "2026-12-04",
+      "level_m": 1.12,
+      "variation_m": 0.03,
       "observation": "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;",
       "source_url": "https://www.marinha.mil.br/chn-6/",
       "measurement_time": null,
       "raw_cells": [
-        "03/12/2026",
+        "04/12/2026",
         "Ladário",
-        "1,09 M;",
-        "+0,06 M;",
+        "1,12 M;",
+        "+0,03 M;",
         "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;"
       ],
-      "collected_at": "2026-12-03T11:56:17Z",
+      "collected_at": "2026-12-04T17:56:57Z",
       "collection_method": "verified_public_web",
-      "snapshot_sha256": "455b67c45d39ada6cdd27564f59155a72b018e9dccd887bbaf107f7cd7abc62d"
+      "snapshot_sha256": "7be696feea5af6e48d3826d7384d15dae385660b8ef0bacd0d393fc7be6788d2"
     },
     {
       "station": "Porto Murtinho",
-      "date": "2026-12-03",
-      "level_m": 5.72,
-      "variation_m": -0.01,
+      "date": "2026-12-04",
+      "level_m": 5.7,
+      "variation_m": -0.02,
       "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
       "source_url": "https://www.marinha.mil.br/chn-6/",
       "measurement_time": null,
       "raw_cells": [
-        "03/12/2026",
+        "04/12/2026",
         "Porto Murtinho",
-        "5,72 M;",
-        "-0,01 M;",
+        "5,70 M;",
+        "-0,02 M;",
         "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
       ],
-      "collected_at": "2026-12-03T11:56:17Z",
+      "collected_at": "2026-12-04T17:56:57Z",
       "collection_method": "verified_public_web",
-      "snapshot_sha256": "455b67c45d39ada6cdd27564f59155a72b018e9dccd887bbaf107f7cd7abc62d"
+      "snapshot_sha256": "7be696feea5af6e48d3826d7384d15dae385660b8ef0bacd0d393fc7be6788d2"
     }
   ],
   "error": null,
@@ -73,10 +73,7 @@
   ],
   "last_direct_attempt_at": "2026-12-04T08:39:02+00:00",
   "direct_status": "unavailable",
-  "observation_status": "stale",
-  "stale_stations": [
-    "Ladário",
-    "Porto Murtinho"
-  ],
-  "last_verified_web_at": "2026-12-04T11:56:25Z"
+  "observation_status": "current",
+  "stale_stations": [],
+  "last_verified_web_at": "2026-12-04T17:56:57Z"
 }
