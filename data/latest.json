@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source_url": "https://www.marinha.mil.br/chn-6/",
-  "checked_at": "2026-12-17T17:14:42+00:00",
-  "last_success_at": "2026-12-17T12:00:15Z",
-  "fetch_status": "error",
+  "checked_at": "2026-12-17T18:05:10Z",
+  "last_success_at": "2026-12-17T18:05:10Z",
+  "fetch_status": "verified_web",
   "stations": [
     {
       "station": "Cáceres",
@@ -46,24 +46,24 @@
     {
       "station": "Porto Murtinho",
       "date": "2026-12-17",
-      "level_m": 6.89,
-      "variation_m": 0.09,
+      "level_m": 6.93,
+      "variation_m": 0.13,
       "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
       "source_url": "https://www.marinha.mil.br/chn-6/",
       "measurement_time": null,
       "raw_cells": [
         "17/12/2026",
         "Porto Murtinho",
-        "6,89 M;",
-        "+0,09 M;",
+        "6,93 M;",
+        "+0,13 M;",
         "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
       ],
-      "collected_at": "2026-12-17T12:00:15Z",
+      "collected_at": "2026-12-17T18:05:10Z",
       "collection_method": "verified_public_web",
-      "snapshot_sha256": "7ee267ff46187383debbb9d56627418ae795a1321802962f910816e4df165e82"
+      "snapshot_sha256": "b8e6b84a604a1a22591ac56f39eb925ebd43222cb81a5ed359ed6f5796c4256f"
     }
   ],
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": null,
   "timezone": "America/Campo_Grande",
   "schedule_local": [
     "07:20",
@@ -75,5 +75,5 @@
   "direct_status": "unavailable",
   "observation_status": "current",
   "stale_stations": [],
-  "last_verified_web_at": "2026-12-17T12:00:15Z"
+  "last_verified_web_at": "2026-12-17T18:05:10Z"
 }

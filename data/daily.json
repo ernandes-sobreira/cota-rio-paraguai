@@ -3403,20 +3403,20 @@
   {
     "station": "Porto Murtinho",
     "date": "2026-12-17",
-    "level_m": 6.89,
-    "variation_m": 0.09,
+    "level_m": 6.93,
+    "variation_m": 0.13,
     "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
     "source_url": "https://www.marinha.mil.br/chn-6/",
     "measurement_time": null,
     "raw_cells": [
       "17/12/2026",
       "Porto Murtinho",
-      "6,89 M;",
-      "+0,09 M;",
+      "6,93 M;",
+      "+0,13 M;",
       "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
     ],
-    "collected_at": "2026-12-17T12:00:15Z",
+    "collected_at": "2026-12-17T18:05:10Z",
     "collection_method": "verified_public_web",
-    "snapshot_sha256": "7ee267ff46187383debbb9d56627418ae795a1321802962f910816e4df165e82"
+    "snapshot_sha256": "b8e6b84a604a1a22591ac56f39eb925ebd43222cb81a5ed359ed6f5796c4256f"
   }
 ]
