@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source_url": "https://www.marinha.mil.br/chn-6/",
-  "checked_at": "2026-12-18T17:57:30Z",
+  "checked_at": "2026-12-18T22:08:50+00:00",
   "last_success_at": "2026-12-18T17:57:30Z",
-  "fetch_status": "verified_web",
+  "fetch_status": "error",
   "stations": [
     {
       "station": "Cáceres",
@@ -63,7 +63,7 @@
       "snapshot_sha256": "8bdfb39d245519e52a27b69c520605ca69c78131b3be2e6724e77519a8230c9a"
     }
   ],
-  "error": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "timezone": "America/Campo_Grande",
   "schedule_local": [
     "07:20",
@@ -71,7 +71,7 @@
     "10:20",
     "14:20"
   ],
-  "last_direct_attempt_at": "2026-12-18T16:49:30+00:00",
+  "last_direct_attempt_at": "2026-12-18T22:08:50+00:00",
   "direct_status": "unavailable",
   "observation_status": "current",
   "stale_stations": [],
