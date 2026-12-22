@@ -3646,5 +3646,62 @@
     "collected_at": "2026-12-21T18:03:07Z",
     "collection_method": "verified_public_web",
     "snapshot_sha256": "55ea6a93f4887d5b331553edcb52b61b14e0413bb9c9d7115b5f5eb54f264ed3"
+  },
+  {
+    "station": "Cáceres",
+    "date": "2026-12-22",
+    "level_m": 2.64,
+    "variation_m": 0.02,
+    "observation": "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "22/12/2026",
+      "Cáceres",
+      "2,64 M;",
+      "+0,02 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);"
+    ],
+    "collected_at": "2026-12-22T11:59:56Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "376353597678b72636f0b44804bf9bec0384228428a7c58921df115f8f4a7751"
+  },
+  {
+    "station": "Ladário",
+    "date": "2026-12-22",
+    "level_m": 1.52,
+    "variation_m": -0.01,
+    "observation": "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "22/12/2026",
+      "Ladário",
+      "1,52 M;",
+      "-0,01 M;",
+      "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;"
+    ],
+    "collected_at": "2026-12-22T11:59:56Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "376353597678b72636f0b44804bf9bec0384228428a7c58921df115f8f4a7751"
+  },
+  {
+    "station": "Porto Murtinho",
+    "date": "2026-12-22",
+    "level_m": 7.35,
+    "variation_m": -0.01,
+    "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "22/12/2026",
+      "Porto Murtinho",
+      "7,35 M;",
+      "-0,01 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
+    ],
+    "collected_at": "2026-12-22T11:59:56Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "376353597678b72636f0b44804bf9bec0384228428a7c58921df115f8f4a7751"
   }
 ]
