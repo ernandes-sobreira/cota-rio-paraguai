@@ -3703,5 +3703,62 @@
     "collected_at": "2026-12-22T11:59:56Z",
     "collection_method": "verified_public_web",
     "snapshot_sha256": "376353597678b72636f0b44804bf9bec0384228428a7c58921df115f8f4a7751"
+  },
+  {
+    "station": "Cáceres",
+    "date": "2026-12-23",
+    "level_m": 2.63,
+    "variation_m": -0.01,
+    "observation": "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "23/12/2026",
+      "Cáceres",
+      "2,63 M;",
+      "-0,01 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);"
+    ],
+    "collected_at": "2026-12-23T12:00:11Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "cec5f711ff7240a8f9632af65711663b373536baa0e6cdf59e93f8720306b7ce"
+  },
+  {
+    "station": "Ladário",
+    "date": "2026-12-23",
+    "level_m": 1.52,
+    "variation_m": 0.0,
+    "observation": "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "23/12/2026",
+      "Ladário",
+      "1,52 M;",
+      "ESTACIONADO;",
+      "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;"
+    ],
+    "collected_at": "2026-12-23T12:00:11Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "cec5f711ff7240a8f9632af65711663b373536baa0e6cdf59e93f8720306b7ce"
+  },
+  {
+    "station": "Porto Murtinho",
+    "date": "2026-12-23",
+    "level_m": 7.34,
+    "variation_m": -0.01,
+    "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "23/12/2026",
+      "Porto Murtinho",
+      "7,34 M;",
+      "-0,01 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
+    ],
+    "collected_at": "2026-12-23T12:00:11Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "cec5f711ff7240a8f9632af65711663b373536baa0e6cdf59e93f8720306b7ce"
   }
 ]
