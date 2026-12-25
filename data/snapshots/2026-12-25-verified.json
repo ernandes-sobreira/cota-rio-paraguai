@@ -1,0 +1,28 @@
+{
+  "source_url": "https://www.marinha.mil.br/chn-6/",
+  "retrieved_at": "2026-12-25T11:56:38Z",
+  "retrieval_method": "verified_public_web",
+  "rows": [
+    [
+      "25/12/2026",
+      "Cáceres",
+      "2,57 M;",
+      "-0,01 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);"
+    ],
+    [
+      "25/12/2026",
+      "Ladário",
+      "1,46 M;",
+      "-0,03 M;",
+      "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;"
+    ],
+    [
+      "25/12/2026",
+      "Porto Murtinho",
+      "7,28 M;",
+      "-0,06 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
+    ]
+  ]
+}

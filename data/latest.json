@@ -1,69 +1,69 @@
 {
   "schema_version": 2,
   "source_url": "https://www.marinha.mil.br/chn-6/",
-  "checked_at": "2026-12-24T23:03:02+00:00",
-  "last_success_at": "2026-12-24T18:03:29Z",
-  "fetch_status": "error",
+  "checked_at": "2026-12-25T11:56:38Z",
+  "last_success_at": "2026-12-25T11:56:38Z",
+  "fetch_status": "verified_web",
   "stations": [
     {
       "station": "Cáceres",
-      "date": "2026-12-24",
-      "level_m": 2.58,
-      "variation_m": -0.05,
+      "date": "2026-12-25",
+      "level_m": 2.57,
+      "variation_m": -0.01,
       "observation": "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);",
       "source_url": "https://www.marinha.mil.br/chn-6/",
       "measurement_time": null,
       "raw_cells": [
-        "24/12/2026",
+        "25/12/2026",
         "Cáceres",
-        "2,58 M;",
-        "-0,05 M;",
+        "2,57 M;",
+        "-0,01 M;",
         "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);"
       ],
-      "collected_at": "2026-12-24T18:03:29Z",
+      "collected_at": "2026-12-25T11:56:38Z",
       "collection_method": "verified_public_web",
-      "snapshot_sha256": "d65d7305719021d1a5100e2fae5241b4ae00e114e72ef6811e59c08c4d309575"
+      "snapshot_sha256": "edb55e8cf4aba17605e1e5d771e9b4c661449ba9b6512f925bf3cff73428cc8b"
     },
     {
       "station": "Ladário",
-      "date": "2026-12-24",
-      "level_m": 1.49,
+      "date": "2026-12-25",
+      "level_m": 1.46,
       "variation_m": -0.03,
       "observation": "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;",
       "source_url": "https://www.marinha.mil.br/chn-6/",
       "measurement_time": null,
       "raw_cells": [
-        "24/12/2026",
+        "25/12/2026",
         "Ladário",
-        "1,49 M;",
+        "1,46 M;",
         "-0,03 M;",
         "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;"
       ],
-      "collected_at": "2026-12-24T18:03:29Z",
+      "collected_at": "2026-12-25T11:56:38Z",
       "collection_method": "verified_public_web",
-      "snapshot_sha256": "d65d7305719021d1a5100e2fae5241b4ae00e114e72ef6811e59c08c4d309575"
+      "snapshot_sha256": "edb55e8cf4aba17605e1e5d771e9b4c661449ba9b6512f925bf3cff73428cc8b"
     },
     {
       "station": "Porto Murtinho",
-      "date": "2026-12-24",
-      "level_m": 7.34,
-      "variation_m": 0.0,
+      "date": "2026-12-25",
+      "level_m": 7.28,
+      "variation_m": -0.06,
       "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
       "source_url": "https://www.marinha.mil.br/chn-6/",
       "measurement_time": null,
       "raw_cells": [
-        "24/12/2026",
+        "25/12/2026",
         "Porto Murtinho",
-        "7,34 M;",
-        "ESTACIONADO",
+        "7,28 M;",
+        "-0,06 M;",
         "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
       ],
-      "collected_at": "2026-12-24T18:03:29Z",
+      "collected_at": "2026-12-25T11:56:38Z",
       "collection_method": "verified_public_web",
-      "snapshot_sha256": "d65d7305719021d1a5100e2fae5241b4ae00e114e72ef6811e59c08c4d309575"
+      "snapshot_sha256": "edb55e8cf4aba17605e1e5d771e9b4c661449ba9b6512f925bf3cff73428cc8b"
     }
   ],
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": null,
   "timezone": "America/Campo_Grande",
   "schedule_local": [
     "07:20",
@@ -75,5 +75,5 @@
   "direct_status": "unavailable",
   "observation_status": "current",
   "stale_stations": [],
-  "last_verified_web_at": "2026-12-24T18:03:29Z"
+  "last_verified_web_at": "2026-12-25T11:56:38Z"
 }
