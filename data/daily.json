@@ -4216,5 +4216,62 @@
     "collected_at": "2026-12-31T12:02:46Z",
     "collection_method": "verified_public_web",
     "snapshot_sha256": "dd732499cb1e81c7cce144c75a05463fbfd778b0cf41878d41f0b62f9b81c52e"
+  },
+  {
+    "station": "Cáceres",
+    "date": "2027-01-01",
+    "level_m": 1.93,
+    "variation_m": -0.1,
+    "observation": "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "01/01/2027",
+      "Cáceres",
+      "1,93 M;",
+      "-0,10 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE CÁCERES - (LEITURA SENDO REALIZADA NA PONTE MARECHAL RONDON);"
+    ],
+    "collected_at": "2027-01-01T11:57:34Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "0ea452a2dfeb1b49262fb3e59933620157274c60e8c10716ee13a59b27cca71d"
+  },
+  {
+    "station": "Ladário",
+    "date": "2027-01-01",
+    "level_m": 1.4,
+    "variation_m": -0.01,
+    "observation": "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "01/01/2027",
+      "Ladário",
+      "1,40 M;",
+      "-0,01 M;",
+      "FONTE : CENTRO DE HIDROGRAFIA E NAVEGAÇÃO DO OESTE;"
+    ],
+    "collected_at": "2027-01-01T11:57:34Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "0ea452a2dfeb1b49262fb3e59933620157274c60e8c10716ee13a59b27cca71d"
+  },
+  {
+    "station": "Porto Murtinho",
+    "date": "2027-01-01",
+    "level_m": 6.62,
+    "variation_m": -0.14,
+    "observation": "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;",
+    "source_url": "https://www.marinha.mil.br/chn-6/",
+    "measurement_time": null,
+    "raw_cells": [
+      "01/01/2027",
+      "Porto Murtinho",
+      "6,62 M;",
+      "-0,14 M;",
+      "FONTE: AGÊNCIA FLUVIAL DE PORTO MURTINHO;"
+    ],
+    "collected_at": "2027-01-01T11:57:34Z",
+    "collection_method": "verified_public_web",
+    "snapshot_sha256": "0ea452a2dfeb1b49262fb3e59933620157274c60e8c10716ee13a59b27cca71d"
   }
 ]
